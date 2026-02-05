@@ -54,7 +54,7 @@ Uber-Ride-Analysis
 ### 1. Data Ingestion & Cleaning  
 **Notebook:** `Data_ingestion_cleaning.ipynb`
 
-**Data**
+**Data**<br>
 Download the dataset from:
 https://www.kaggle.com/datasets/yashdevladdha/uber-ride-analytics-dashboard
 
@@ -164,4 +164,4 @@ This project demonstrates the ability to:
 
 **Author:** Satyam  
 
-Feel free to connect on **LinkedIn** or explore more projects on **GitHub**.
+Feel free to connect on [**LinkedIn**](https://www.linkedin.com/in/satyam-a36681227/) or explore more projects on [**GitHub**](https://github.com/SatyamX0802).

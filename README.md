@@ -38,7 +38,7 @@ Uber-Ride-Analysis
 │
 ├── reports
 │ ├── visual_plots
-│ └── business_report.ppt
+│ └── Business_report.pdf
 │
 ├── env # Virtual environment (excluded from version control)
 ├── .gitignore

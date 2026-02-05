@@ -6,6 +6,22 @@ __pycache__/
 # C extensions
 *.so
 
+# Data directories
+Data/raw/
+Data/processed/
+
+# Data files (extra safety)
+*.csv
+*.tsv
+*.parquet
+*.xlsx
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
 # Distribution / packaging
 .Python
 build/

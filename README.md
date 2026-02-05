@@ -22,7 +22,7 @@ The objective is to derive **actionable business insights** that can help a ride
 ---
 
 ## Project Structure
-
+```text
 Uber-Ride-Analysis
 │
 ├── Data # Raw and processed datasets (not committed)
@@ -45,7 +45,7 @@ Uber-Ride-Analysis
 ├── README.md
 ├── LICENSE
 └── requirements.txt
-
+```
 
 ---
 
@@ -54,7 +54,7 @@ Uber-Ride-Analysis
 ### 1. Data Ingestion & Cleaning  
 **Notebook:** `Data_ingestion_cleaning.ipynb`
 
-## Data
+**Data**
 Download the dataset from:
 https://www.kaggle.com/datasets/yashdevladdha/uber-ride-analytics-dashboard
 
